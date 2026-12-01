@@ -1,7 +1,7 @@
 [
     {
         "Nombre": "Saldano Gonzalo",
-        "ELO Blitz": 2062
+        "ELO Blitz": 2072
     },
     {
         "Nombre": "Sanduay Nicolas",
@@ -12,6 +12,10 @@
         "ELO Blitz": 2029
     },
     {
+        "Nombre": "Fernandez Babasz Santiago",
+        "ELO Blitz": 2007
+    },
+    {
         "Nombre": "Fernandez Babasz Santiago Ernest",
         "ELO Blitz": 1988
     },
@@ -20,20 +24,20 @@
         "ELO Blitz": 1964
     },
     {
+        "Nombre": "Perez Fracisco",
+        "ELO Blitz": 1916
+    },
+    {
+        "Nombre": "Molina Salazar Facundo",
+        "ELO Blitz": 1913
+    },
+    {
         "Nombre": "Leone Mariano",
         "ELO Blitz": 1842
     },
     {
-        "Nombre": "Molina Salazar Facundo",
-        "ELO Blitz": 1836
-    },
-    {
         "Nombre": "Morales Pedro",
         "ELO Blitz": 1817
-    },
-    {
-        "Nombre": "Opatril Guillermo",
-        "ELO Blitz": 1799
     },
     {
         "Nombre": "Morales Pedro Jorge",
@@ -48,6 +52,14 @@
         "ELO Blitz": 1782
     },
     {
+        "Nombre": "Opatril Guillermo",
+        "ELO Blitz": 1767
+    },
+    {
+        "Nombre": "Pallone Tatiana",
+        "ELO Blitz": 1740
+    },
+    {
         "Nombre": "Saragossi Guido",
         "ELO Blitz": 1734
     },
@@ -56,24 +68,28 @@
         "ELO Blitz": 1723
     },
     {
-        "Nombre": "Silvero Joaquin",
-        "ELO Blitz": 1688
+        "Nombre": "Almada Bautista",
+        "ELO Blitz": 1722
     },
     {
-        "Nombre": "Pallone Tatiana",
-        "ELO Blitz": 1685
+        "Nombre": "Silvero Joaquin",
+        "ELO Blitz": 1692
     },
     {
         "Nombre": "Pineda Thiago",
-        "ELO Blitz": 1657
+        "ELO Blitz": 1653
     },
     {
         "Nombre": "Pousa Federico",
         "ELO Blitz": 1649
     },
     {
-        "Nombre": "Gonzalez Nazareno",
-        "ELO Blitz": 1644
+        "Nombre": "Ricchio Mario",
+        "ELO Blitz": 1636
+    },
+    {
+        "Nombre": "Serrano Corsillo Santino",
+        "ELO Blitz": 1634
     },
     {
         "Nombre": "Frias Perez Mateo",
@@ -96,16 +112,32 @@
         "ELO Blitz": 1604
     },
     {
+        "Nombre": "Gonzalez Felipe",
+        "ELO Blitz": 1597
+    },
+    {
+        "Nombre": "Bengochea Federico",
+        "ELO Blitz": 1593
+    },
+    {
         "Nombre": "Pou Pedro",
         "ELO Blitz": 1587
+    },
+    {
+        "Nombre": "Indo Juan",
+        "ELO Blitz": 1581
     },
     {
         "Nombre": "Amarilla Eros",
         "ELO Blitz": 1579
     },
     {
-        "Nombre": "Almada Bautista",
-        "ELO Blitz": 1578
+        "Nombre": "Rossé Mariano",
+        "ELO Blitz": 1576
+    },
+    {
+        "Nombre": "Gonzalez Nazareno",
+        "ELO Blitz": 1569
     },
     {
         "Nombre": "Decipio Jeremias",
@@ -116,7 +148,15 @@
         "ELO Blitz": 1567
     },
     {
+        "Nombre": "Gorini Joaquin",
+        "ELO Blitz": 1564
+    },
+    {
         "Nombre": "Martinez Facundo",
+        "ELO Blitz": 1560
+    },
+    {
+        "Nombre": "Altamirano Victoria",
         "ELO Blitz": 1560
     },
     {
@@ -136,6 +176,10 @@
         "ELO Blitz": 1545
     },
     {
+        "Nombre": "Vargas Alejandro",
+        "ELO Blitz": 1545
+    },
+    {
         "Nombre": "Medina Alex",
         "ELO Blitz": 1542
     },
@@ -148,36 +192,24 @@
         "ELO Blitz": 1535
     },
     {
-        "Nombre": "Gonzalez Felipe",
-        "ELO Blitz": 1524
+        "Nombre": "Ruiz Jimenez Matias",
+        "ELO Blitz": 1525
     },
     {
         "Nombre": "Herrera Bruno",
         "ELO Blitz": 1522
     },
     {
+        "Nombre": "Serrano Nestor",
+        "ELO Blitz": 1518
+    },
+    {
         "Nombre": "Amarilla Marco",
         "ELO Blitz": 1516
     },
     {
-        "Nombre": "Gorini Joaquin",
-        "ELO Blitz": 1515
-    },
-    {
         "Nombre": "Villar Rodrigo",
         "ELO Blitz": 1514
-    },
-    {
-        "Nombre": "Indo Juan",
-        "ELO Blitz": 1514
-    },
-    {
-        "Nombre": "Altamirano Victoria",
-        "ELO Blitz": 1513
-    },
-    {
-        "Nombre": "Vargas Alejandro",
-        "ELO Blitz": 1512
     },
     {
         "Nombre": "Villaverde Kevin",
@@ -192,7 +224,7 @@
         "ELO Blitz": 1505
     },
     {
-        "Nombre": "Salleres Kiara",
+        "Nombre": "Selci Dante",
         "ELO Blitz": 1504
     },
     {
@@ -200,11 +232,19 @@
         "ELO Blitz": 1503
     },
     {
-        "Nombre": "Gomez Maiten",
-        "ELO Blitz": 1502
+        "Nombre": "Marey Mauro",
+        "ELO Blitz": 1500
+    },
+    {
+        "Nombre": "Completa Alan Nicolas",
+        "ELO Blitz": 1500
     },
     {
         "Nombre": "Completa Alan",
+        "ELO Blitz": 1500
+    },
+    {
+        "Nombre": "Cisneros Luana",
         "ELO Blitz": 1500
     },
     {
@@ -216,11 +256,19 @@
         "ELO Blitz": 1500
     },
     {
-        "Nombre": "Marey Mauro",
+        "Nombre": "Molina Facundo",
         "ELO Blitz": 1500
     },
     {
-        "Nombre": "Molina Facundo",
+        "Nombre": "Maciel Cristian",
+        "ELO Blitz": 1500
+    },
+    {
+        "Nombre": "Cruz Benjamin",
+        "ELO Blitz": 1500
+    },
+    {
+        "Nombre": "Almada Juan Bautista",
         "ELO Blitz": 1500
     },
     {
@@ -232,15 +280,19 @@
         "ELO Blitz": 1500
     },
     {
-        "Nombre": "Almada Juan Bautista",
-        "ELO Blitz": 1500
-    },
-    {
-        "Nombre": "Rossé Mariano",
+        "Nombre": "Gigena Federico",
         "ELO Blitz": 1500
     },
     {
         "Nombre": "Acosta Camila",
+        "ELO Blitz": 1500
+    },
+    {
+        "Nombre": "Zapata Natanael",
+        "ELO Blitz": 1500
+    },
+    {
+        "Nombre": "Diaz Ian",
         "ELO Blitz": 1500
     },
     {
@@ -252,11 +304,7 @@
         "ELO Blitz": 1500
     },
     {
-        "Nombre": "Schneider Eber",
-        "ELO Blitz": 1500
-    },
-    {
-        "Nombre": "Zapata Natanael",
+        "Nombre": "Schneider Eder",
         "ELO Blitz": 1500
     },
     {
@@ -272,10 +320,6 @@
         "ELO Blitz": 1500
     },
     {
-        "Nombre": "Rosales Eliseo",
-        "ELO Blitz": 1500
-    },
-    {
         "Nombre": "Vega Elias",
         "ELO Blitz": 1500
     },
@@ -284,27 +328,15 @@
         "ELO Blitz": 1500
     },
     {
+        "Nombre": "Schneider Eber",
+        "ELO Blitz": 1500
+    },
+    {
+        "Nombre": "Romero Ivan",
+        "ELO Blitz": 1500
+    },
+    {
         "Nombre": "Sorrentino Juan Bautista",
-        "ELO Blitz": 1500
-    },
-    {
-        "Nombre": "Gaztanaga Miguel",
-        "ELO Blitz": 1500
-    },
-    {
-        "Nombre": "Caceres Diego",
-        "ELO Blitz": 1500
-    },
-    {
-        "Nombre": "Completa Alan Nicolas",
-        "ELO Blitz": 1500
-    },
-    {
-        "Nombre": "Cisneros Luana",
-        "ELO Blitz": 1500
-    },
-    {
-        "Nombre": "Ricchio Mario",
         "ELO Blitz": 1500
     },
     {
@@ -312,8 +344,20 @@
         "ELO Blitz": 1500
     },
     {
+        "Nombre": "Caceres Diego",
+        "ELO Blitz": 1500
+    },
+    {
+        "Nombre": "Gaztanaga Miguel",
+        "ELO Blitz": 1500
+    },
+    {
         "Nombre": "Tello Maximo",
         "ELO Blitz": 1497
+    },
+    {
+        "Nombre": "Salleres Kiara",
+        "ELO Blitz": 1493
     },
     {
         "Nombre": "Erro Valentin",
@@ -328,16 +372,20 @@
         "ELO Blitz": 1482
     },
     {
-        "Nombre": "Dominguez Segundo",
-        "ELO Blitz": 1474
+        "Nombre": "Dobrovolny Juliana",
+        "ELO Blitz": 1476
+    },
+    {
+        "Nombre": "Gomez Maiten",
+        "ELO Blitz": 1475
     },
     {
         "Nombre": "Vedia Alejandro",
         "ELO Blitz": 1474
     },
     {
-        "Nombre": "Ortiz Stefano",
-        "ELO Blitz": 1473
+        "Nombre": "Dominguez Segundo",
+        "ELO Blitz": 1474
     },
     {
         "Nombre": "Miño Ezequiel",
@@ -364,6 +412,10 @@
         "ELO Blitz": 1454
     },
     {
+        "Nombre": "Sosa Lucas",
+        "ELO Blitz": 1454
+    },
+    {
         "Nombre": "Condo Gael",
         "ELO Blitz": 1452
     },
@@ -384,6 +436,10 @@
         "ELO Blitz": 1428
     },
     {
+        "Nombre": "Aguirre Franco",
+        "ELO Blitz": 1427
+    },
+    {
         "Nombre": "Sorrentino Juan Pedro",
         "ELO Blitz": 1426
     },
@@ -396,6 +452,10 @@
         "ELO Blitz": 1415
     },
     {
+        "Nombre": "Ortiz Stefano",
+        "ELO Blitz": 1410
+    },
+    {
         "Nombre": "Gonzalez Bautista",
         "ELO Blitz": 1405
     },
@@ -404,12 +464,12 @@
         "ELO Blitz": 1397
     },
     {
-        "Nombre": "Dobrovolny Juliana",
-        "ELO Blitz": 1396
-    },
-    {
         "Nombre": "Martinez Benjamin",
         "ELO Blitz": 1392
+    },
+    {
+        "Nombre": "Rosales Eliseo",
+        "ELO Blitz": 1388
     },
     {
         "Nombre": "Quesada Franco",
